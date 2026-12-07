@@ -37,8 +37,8 @@ class AnalysisConfig:
     #Reference lattice parameter to compare the measured data with. 3.92 is for Pt
     # Used in strain calculations.
     # a_ref: float = 4.0 #Au-Pd cross-grating
-    # a_ref: float = 3.92 #Pt
-    a_ref: float = 3.9239 #Pt
+    a_ref: float = 3.92 #Pt
+    #a_ref: float = 3.9239 #Pt
     # a_ref: float = 4.0782 #Au
     # a_ref: float = 3.8902 #Pd
     #The atomic number for the reference crystal, here 78 = Pt. This only influences the crystal object.
