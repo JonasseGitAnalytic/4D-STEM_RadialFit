@@ -6,7 +6,7 @@
                     'num_bins': 300,
                     'k_broadening': 0.005,
                     'shell_thickness': 3,
-                    'a_ref': 3.9239,
+                    'a_ref': 3.92,
                     'atom_num': 78,
                     'binning': 1,
                     'sampling': 1,
